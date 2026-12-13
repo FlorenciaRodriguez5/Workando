@@ -14,7 +14,10 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="Estilos/style.css" />
-    <title>Workando | Nosotros</title>
+    <title>Nosotros y nuestra historia | Workando</title>
+    <meta name="description" content="Conocé al equipo de Workando y recorré su historia desde el primer newsletter hasta la creación de recursos para trabajadores remotos." />
+    <link rel="icon" type="image/png" href="Recursos%20multimedia/Logo%201.png" />
+    <script src="JavaScript/main.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -66,7 +69,7 @@
         </div>
         <img
           src="Recursos multimedia/img3.jpeg"
-          alt="Equipo de Workando al aire libre"
+          alt="Flores con el mensaje «Whatever you focus on, grows»"
         />
       </section>
       <!-- Equipo -->
@@ -153,53 +156,46 @@
             crecimiento.
           </p>
           <div class="footer-social">
-            <a href="#" aria-label="Instagram">
-              <i class="fa-brands fa-instagram"> </i>
-            </a>
-            <a href="#" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"> </i>
-            </a>
+            <span role="img" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </span>
+            <span role="img" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </span>
             <a href="mailto:workando.ok@gmail.com" aria-label="Correo">
               <i class="fa-solid fa-envelope"> </i>
             </a>
-            <a href="#" aria-label="Correo">
-              <i class="fa-brands fa-spotify"></i>
-            </a>
+            <span role="img" aria-label="Spotify">
+              <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+            </span>
           </div>
         </section>
-        <nav>
-          <h3>Navegación</h3>
+        <nav aria-label="Navegación del pie">
+          <h2>Navegación</h2>
           <ul>
-            <li>
-              <a href="index.html">Inicio</a>
-            </li>
-            <li>
-              <a href="recursos.html">Recursos</a>
-            </li>
-            <li>
-              <a href="blogs.html">Blogs</a>
-            </li>
-            <li>
-              <a href="e-books.html">E-books</a>
-            </li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="e-books.html">E-books</a></li>
           </ul>
         </nav>
-        <nav>
-          <h3>Herramientas</h3>
+        <nav aria-label="Herramientas">
+          <h2>Herramientas</h2>
           <ul>
-            <li><a href="#">Guías de productividad</a></li>
-            <li><a href="https://www.notion.com/es">Plantillas Notion</a></li>
+            <li><a href="recursos.html#descargas">Guías de productividad</a></li>
+            <li><a href="https://www.notion.com/es" target="_blank" rel="noopener noreferrer">Plantillas Notion</a></li>
             <li>
               <a
-                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/"
+                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/" target="_blank" rel="noopener noreferrer"
                 >Calculadora Freelance</a
               >
             </li>
-            <li><a href="https://discord.com/"> Comunidad Discord</a></li>
+            <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer"> Comunidad Discord</a></li>
           </ul>
         </nav>
         <section class="footer-newsletter" id="footer-newsletter">
-          <h3>Unite a la vibra</h3>
+          <h2>Unite a la vibra</h2>
           <p>Consejos únicos para tu trabajo y bienestar.</p>
           <form>
             <input
@@ -210,13 +206,13 @@
             />
             <button>Suscribirme</button>
           </form>
+          <p id="mensaje-newsletter" aria-live="polite"></p>
         </section>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Workando.</span>
         <div>
-          <a href="#">Términos</a>
-          <a href="#">Privacidad</a>
+          <span>Términos</span> <span>Privacidad</span>
         </div>
       </div>
     </footer>

@@ -1,0 +1,15 @@
+WORKANDO | Contrato freelance — plantilla orientativa
+Ejemplo para completar y revisar con asesoramiento local antes de firmar.
+
+Fecha y lugar: [completar]
+Profesional: [nombre y contacto]
+Cliente: [nombre y contacto]
+
+1. Proyecto. El profesional entregará [piezas, formatos y alcance] el [fecha].
+2. Materiales. El cliente facilitará [insumos] antes del [fecha].
+3. Revisiones. Se incluyen [cantidad] rondas. Los cambios extra se presupuestarán y aprobarán por escrito.
+4. Pago. Total [importe y moneda]. Anticipo [monto y fecha]. Saldo [monto, fecha y medio].
+5. Uso de las entregas. Ambas partes acuerdan [usos permitidos, duración y condiciones].
+6. Cancelación. Se acordará [aviso previo y pago del trabajo realizado].
+
+Firma del profesional: __________    Firma del cliente: __________

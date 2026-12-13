@@ -6,7 +6,9 @@
   --beige: #f5eee6;
   --card: #f2ece4;
   --ink: #18332c;
-  --muted: #65716c;
+  --muted: #596760;
+  --orange-text: #b9380a;
+  --on-orange: #102c25;
   --serif: "DM Serif Display", Georgia, serif;
   --sans: "Josefin Sans", sans-serif;
 }
@@ -62,7 +64,7 @@ ul {
 }
 .nav-links a {
   color: white;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 600;
 }
 .nav-links a.active {
@@ -85,14 +87,14 @@ ul {
   border-radius: 999px;
   background: var(--orange);
   color: white;
-  font: 700 0.72rem var(--sans);
+  font: 700 0.8rem var(--sans);
 }
 .eyebrow,
 .accent {
   color: var(--orange);
 }
 .eyebrow {
-  font-size: 0.65rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -177,14 +179,14 @@ ul {
   color: white;
 }
 .feature-card h3,
-.resource-card h3 {
+.resource-card h2 {
   font: 400 1.1rem var(--serif);
 }
 .feature-card p,
 .resource-card p {
   margin-top: 8px;
   color: var(--muted);
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   line-height: 1.45;
 }
 .testimonial {
@@ -225,12 +227,17 @@ cite {
   flex-wrap: wrap;
   gap: 8px;
 }
-.filters a {
+.filters button {
+  background: var(--beige);
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
   padding: 0.5rem 0.8rem;
   border-radius: 999px;
-  font-size: 0.68rem;
+  font-size: 0.8rem;
 }
-.filters a:first-child {
+.filters button.active {
   background: var(--orange);
   color: white;
 }
@@ -251,12 +258,12 @@ cite {
   border-radius: 999px;
   background: var(--green);
   color: white;
-  font-size: 0.55rem;
+  font-size: 0.8rem;
 }
 .resource-download {
   margin-top: 15px;
   padding: 0.55rem 0.75rem;
-  font-size: 0.62rem;
+  font-size: 0.8rem;
 }
 /* Blogs, e-books y nosotros. */
 .blog-page,
@@ -326,12 +333,16 @@ cite {
 .ebook-card p {
   margin: 7px 0;
   color: var(--muted);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   line-height: 1.4;
 }
+.blog-page button { cursor: pointer; }
+.blog-page button.read-more { background: transparent; border: 0; font-family: inherit; }
+.blog-page button[aria-expanded="true"] > :last-child { display: inline-block; transform: rotate(-90deg); }
+.featured-content #nomada { margin-top: 14px; }
 .read-more {
   color: var(--green);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 .ebook-promo {
@@ -372,19 +383,63 @@ cite {
   object-fit: contain;
   background: var(--cream);
   border-radius: 12px;
-  object-fit: cover;
 }
 .ebook-card footer {
   display: flex;
   justify-content: space-between;
   margin-top: 10px;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 .buy-button {
   padding: 0.45rem 0.6rem;
-  font-size: 0.58rem;
+  font-size: 0.8rem;
 }
+#lecturas img, #lecturas .sin-portada {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background: var(--cream);
+  border-radius: 12px;
+}
+#lecturas .sin-portada { display: grid; place-items: center; }
+#lecturas article { min-width: 0; overflow-wrap: anywhere; }
+#lecturas a { text-decoration: underline; }
+
+.ebook-page button { cursor: pointer; }
+#carrito {
+  margin-top: 40px;
+  padding: clamp(16px, 4vw, 36px);
+  background: var(--card);
+  border-radius: 14px;
+}
+#carrito li:not([hidden]), #carrito .acciones {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+#carrito li {
+  padding: 16px 0;
+  justify-content: space-between;
+  border-bottom: 1px solid #e6dfd5;
+}
+#carrito li > div:first-child { flex: 1 1 280px; }
+#carrito h3 { font: 400 1.05rem var(--serif); }
+#carrito p:not(:empty), #carrito strong { margin: 12px 0; }
+#carrito strong { display: block; }
+#carrito button {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font: 600 0.9rem var(--sans);
+  background: var(--green);
+  color: white;
+}
+#carrito #finalizar { background: var(--orange); color: var(--ink); }
+#carrito button:disabled { opacity: 0.55; cursor: default; }
+#carrito a { text-decoration: underline; }
+
 .about-hero {
   display: grid;
   grid-template-columns: 1fr 280px;
@@ -437,12 +492,12 @@ cite {
 .year-card h3 {
   margin: 4px 0;
   color: var(--orange);
-  font-size: 0.65rem;
+  font-size: 0.8rem;
 }
 .team-card p,
 .year-card p {
   color: var(--muted);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   line-height: 1.4;
 }
 .journey > p {
@@ -477,10 +532,10 @@ cite {
 .footer-info p,
 .footer-newsletter p {
   margin: 15px 0;
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   line-height: 1.5;
 }
-.footer-container h3 {
+.footer-container h2 {
   margin-bottom: 13px;
   color: white;
   font: 400 0.9rem var(--serif);
@@ -489,13 +544,14 @@ cite {
   margin-bottom: 8px;
 }
 .footer-container li a {
-  font-size: 0.68rem;
+  font-size: 0.8rem;
 }
 .footer-social {
   display: flex;
   gap: 7px;
 }
-.footer-social a {
+.footer-social a,
+.footer-social span {
   display: grid;
   place-items: center;
   width: 24px;
@@ -503,7 +559,7 @@ cite {
   border-radius: 50%;
   background: #176a5a;
   color: white;
-  font-size: 0.65rem;
+  font-size: 0.8rem;
 }
 .footer-newsletter form {
   display: flex;
@@ -521,14 +577,14 @@ cite {
   padding: 0 0.8rem;
   background: var(--orange);
   color: white;
-  font: 700 0.62rem var(--sans);
+  font: 700 0.8rem var(--sans);
 }
 .footer-bottom {
   display: flex;
   justify-content: space-between;
   padding: 18px 0;
   border-top: 1px solid #ffffff28;
-  font-size: 0.58rem;
+  font-size: 0.8rem;
 }
 .footer-bottom div {
   display: flex;
@@ -546,14 +602,31 @@ cite {
 .nav-links a.active { background: #ffe3d2; color: #b9380a; }
 .nav-links .newsletter-link { background: var(--green); color: white; }
 .home-page .nav-links a { color: white; }
-.home-page .nav-links a.active { background: var(--orange); }
+.home-page .nav-links a.active { background: var(--orange); color: var(--on-orange); }
 .home-page .nav-links .newsletter-link { background: var(--cream); color: var(--green); }
 a:focus-visible, button:focus-visible, input:focus-visible {
-  outline: 3px solid var(--orange);
+  outline: 3px solid var(--green);
+  box-shadow: 0 0 0 4px white;
   outline-offset: 4px;
 }
 a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.section-heading span, .catalogue-heading span { color: var(--orange); }
+.section-heading span, .catalogue-heading span, .content-title .accent,
+.about-hero .accent, .page-hero .eyebrow, .team-card h4, .year-card h3 {
+  color: var(--orange-text);
+}
+.button, .resource-download, .buy-button, .filters button.active,
+.footer-newsletter button, #carrito #finalizar { color: var(--on-orange); }
+.footer-container li a, .footer-newsletter p, .footer-info p { line-height: 1.5; }
+.footer-container li a { overflow-wrap: anywhere; }
+.footer-newsletter, .footer-container nav { min-width: 0; }
+.ebook-card footer { flex-wrap: wrap; }
+.footer-social span { opacity: 0.8; }
+.footer-container a:focus-visible, .home-page .site-header a:focus-visible,
+.home-hero a:focus-visible, .featured-post button:focus-visible,
+.ebook-promo button:focus-visible, .footer-newsletter :focus-visible {
+  outline-color: white;
+  box-shadow: none;
+}
 .hero-copy h1 .accent, blockquote { font-style: italic; }
 .hero-copy .eyebrow {
   display: inline-block;
@@ -561,7 +634,7 @@ a:hover { text-decoration: underline; text-underline-offset: 4px; }
   padding: 7px 12px;
   border: 1px solid var(--orange);
   border-radius: 999px;
-  color: var(--orange);
+  color: #ff864f;
 }
 .hero-image { aspect-ratio: 1; object-fit: cover; }
 .ebook-promo img {
@@ -588,7 +661,6 @@ a:hover { text-decoration: underline; text-underline-offset: 4px; }
   border-radius: 50%;
   background: #ffdfcb;
 }
-.filters a { background: var(--beige); }
 .team-card { align-items: center; background: var(--cream); border: 1px solid #e6dfd5; padding: 24px; }
 .team-card img { border-radius: 60px 12px 60px 12px; }
 .year-card h3 { margin-bottom: 16px; font: 400 2rem var(--serif); }
@@ -646,7 +718,7 @@ a:hover { text-decoration: underline; text-underline-offset: 4px; }
     gap: 7px 10px;
   }
   .nav-links a {
-    font-size: 0.62rem;
+    font-size: 0.8rem;
   }
   .feature-grid,
   .resource-grid,
@@ -670,6 +742,9 @@ a:hover { text-decoration: underline; text-underline-offset: 4px; }
 }
 
 /* Ajustes para tablet y celular */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .footer-container { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 1000px) {
   .site-nav, .page-width, .footer-container, .footer-bottom { width: calc(100% - 48px); }
   .site-nav { flex-wrap: wrap; justify-content: center; padding-block: 20px; }

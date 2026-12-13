@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Estilos/style.css" />
+    <title>Blog de trabajo remoto y bienestar | Workando</title>
+    <meta name="description" content="Leé artículos sobre vida nómada, finanzas freelance, concentración y confianza para trabajar a tu ritmo desde cualquier lugar." />
+    <link rel="icon" type="image/png" href="Recursos%20multimedia/Logo%201.png" />
+    <script src="JavaScript/main.js" defer></script>
+    <script src="JavaScript/blogs.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Menú principal">
+        <a class="logo" href="index.html">
+          <img src="Recursos multimedia/Logo 1.png" alt="Workando" />
+        </a>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="nosotros.html">Nosotros</a>
+          </li>
+          <li>
+            <a href="recursos.html">Recursos</a>
+          </li>
+          <li>
+            <a class="active" aria-current="page" href="blogs.html">Blogs</a>
+          </li>
+          <li>
+            <a href="e-books.html">E-books</a>
+          </li>
+          <li>
+            <a class="newsletter-link" href="#footer-newsletter">Newsletter</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="blog-page page-width">
+      <!-- Artículo destacado -->
+      <article class="featured-post">
+        <img
+          src="Recursos multimedia/img2.jpeg"
+          alt="Mensaje «Remember your goals» sobre un fondo naranja"
+        />
+        <div class="featured-content">
+          <p class="eyebrow">Artículo destacado</p>
+          <h1>
+            Guía de supervivencia emocional para el nómada digital autónomo
+          </h1>
+          <p>
+            Trabajar en libertad no siempre significa estar bien. Una guía para
+            cuidar tu energía, sostener tu rutina y disfrutar el recorrido.
+          </p>
+          <p id="nomada" hidden>
+            Al llegar a una ciudad nueva, buscá tres puntos de referencia. Un lugar
+            tranquilo para trabajar, una plaza para cortar la tarde y una persona
+            con quien compartir un mate, aunque sea por videollamada. Reservá ese
+            rato en tu agenda antes de llenarla de reuniones. También viajaste
+            para conocer el barrio.
+          </p>
+          <button type="button" class="button" aria-expanded="false" aria-controls="nomada">
+            <span>Leer artículo</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </article>
+      <h2 id="ultimas-publicaciones" class="content-title">
+        Últimas entregas de la <span class="accent">Bitácora</span>
+      </h2>
+      <section class="blog-grid">
+        <article class="blog-card">
+          <img src="Recursos multimedia/img4.jpeg" alt="" />
+          <div>
+            <h3>El arte de aburrirse en la era del scroll infinito</h3>
+            <p>Una pausa necesaria para recuperar atención e ideas propias.</p>
+            <p id="pausa" hidden>Mientras se calienta el agua para el mate, dejá el celular en otra habitación. Mirá por la ventana y dejá que la cabeza se vaya un rato por las ramas. Si aparece una idea, anotala. Si no aparece nada, igual te regalaste una pausa.</p>
+            <button type="button" class="read-more" aria-expanded="false" aria-controls="pausa">
+              <span>Leer más</span> <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img src="Recursos multimedia/img4.jpeg" alt="" />
+          <div>
+            <h3>Finanzas para espíritus libres y desordenados</h3>
+            <p>Un punto de partida simple para ordenar tus números.</p>
+            <p id="cuentas" hidden>¿Ese proyecto ya lo cobraste o todavía estás esperando la transferencia? Abrí una hoja con dos columnas: «Cobré» y «Me deben». Cada viernes, mové los pagos que llegaron y anotá a quién tenés que escribirle el lunes. Con diez minutos alcanza para empezar.</p>
+            <button type="button" class="read-more" aria-expanded="false" aria-controls="cuentas">
+              <span>Leer más</span> <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img src="Recursos multimedia/img4.jpeg" alt="" />
+          <div>
+            <h3>Diseñando tu oficina móvil frente al mar</h3>
+            <p>Ergonomía y conectividad sin perder la calma.</p>
+            <p id="oficina" hidden>Antes de instalarte con vista al mar, probá una videollamada desde la mesa. Fijate si el viento tapa tu voz y si podés leer la pantalla a la sombra. Descargá los archivos del día por si se corta la conexión. Y cuando cierres la compu, hacete un rato para la playa.</p>
+            <button type="button" class="read-more" aria-expanded="false" aria-controls="oficina">
+              <span>Leer más</span> <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img src="Recursos multimedia/img4.jpeg" alt="" />
+          <div>
+            <h3>Cómo lidiar con el síndrome del impostor</h3>
+            <p>Estrategias para confiar más en tu talento real.</p>
+            <p id="confianza" hidden>Armá una carpeta llamada «Esto lo resolví». Guardá una devolución que te hizo sonreír y un borrador junto a su versión final. La próxima vez que dudes antes de mandar una propuesta, mirá qué cambiaste entre esas dos versiones. Ahí hay una habilidad que podés nombrar.</p>
+            <button type="button" class="read-more" aria-expanded="false" aria-controls="confianza">
+              <span>Leer más</span> <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+    <!-- Pie de página -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <section class="footer-info">
+          <img src="Recursos multimedia/Banner.png" alt="Workando" />
+          <p>
+            El espacio donde el trabajo remoto, la creatividad libre y el
+            profesionalismo consciente florecen juntos bajo el sol del
+            crecimiento.
+          </p>
+          <div class="footer-social">
+            <span role="img" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </span>
+            <span role="img" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </span>
+            <a href="mailto:workando.ok@gmail.com" aria-label="Correo">
+              <i class="fa-solid fa-envelope"> </i>
+            </a>
+            <span role="img" aria-label="Spotify">
+              <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+            </span>
+          </div>
+        </section>
+        <nav aria-label="Navegación del pie">
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="e-books.html">E-books</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Herramientas">
+          <h2>Herramientas</h2>
+          <ul>
+            <li><a href="recursos.html#descargas">Guías de productividad</a></li>
+            <li><a href="https://www.notion.com/es" target="_blank" rel="noopener noreferrer">Plantillas Notion</a></li>
+            <li>
+              <a
+                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/" target="_blank" rel="noopener noreferrer"
+                >Calculadora Freelance</a
+              >
+            </li>
+            <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer"> Comunidad Discord</a></li>
+          </ul>
+        </nav>
+        <section class="footer-newsletter" id="footer-newsletter">
+          <h2>Unite a la vibra</h2>
+          <p>Consejos únicos para tu trabajo y bienestar.</p>
+          <form>
+            <input
+              type="email"
+              aria-label="Correo electrónico"
+              placeholder="persona@correo.com"
+              required
+            />
+            <button>Suscribirme</button>
+          </form>
+          <p id="mensaje-newsletter" aria-live="polite"></p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Workando.</span>
+        <div>
+          <span>Términos</span> <span>Privacidad</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
