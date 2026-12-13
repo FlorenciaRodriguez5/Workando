@@ -14,7 +14,12 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="Estilos/style.css" />
-    <title>Workando | E-books</title>
+    <title>E-books de negociación, liderazgo y productividad | Workando</title>
+    <meta name="description" content="Explorá la colección de e-books de Workando, conocé la guía para evaluar ofertas de trabajo remoto y descubrí lecturas sobre gestión del tiempo." />
+    <link rel="icon" type="image/png" href="Recursos%20multimedia/Logo%201.png" />
+    <script src="JavaScript/main.js" defer></script>
+    <script src="JavaScript/carrito.js" defer></script>
+    <script src="JavaScript/api.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -53,18 +58,18 @@
           <p>
             Una guía clara para reconocer red flags a la hora de explorar
             ofertas laborales en un mundo donde los engaños y los fraudes
-            transcienden al ambito laboral remoto.
+            también afectan al ámbito laboral remoto.
           </p>
           <div class="promo-actions">
-            <a class="button" href="#coleccion"
+            <button class="button" type="button" data-libro="guia"
               >Comprar ahora <i class="fa-solid fa-cart-shopping"> </i>
-            </a>
+            </button>
             <span class="promo-price">$19.99</span>
           </div>
         </div>
         <img
           src="Recursos multimedia/guide.png"
-          alt="Portada de la guía de finanzas"
+          alt="Portada de Remoter's Declassified Survival Guide"
         />
       </section>
       <section id="coleccion">
@@ -81,42 +86,42 @@
           <article class="ebook-card">
             <img
               src="Recursos multimedia/book1.jpeg"
-              alt="Finanzas para personas libres"
+              alt="Portada de Negociación y persuasión"
             />
             <div>
               <h3>
-                Negociación y persuasión técnicas para convertirlo en ganador
+                Negociación y persuasión: técnicas para convertirlo en ganador
               </h3>
               <p>
                 Para convertirte en un ganador al negociar y persuadir, debes
                 prepararte a fondo, separar las personas del problema y usar
-                tácticas basadas en intereses mutuos
+                tácticas basadas en intereses mutuos.
               </p>
               <footer>
                 <span>$19.99</span>
-                <a class="buy-button" href="#"
+                <button class="buy-button" type="button" data-libro="negociacion"
                   >Comprar <i class="fa-solid fa-cart-shopping"> </i>
-                </a>
+                </button>
               </footer>
             </div>
           </article>
           <article class="ebook-card">
-            <img src="Recursos multimedia/book2.jpeg" alt="Slow work" />
+            <img src="Recursos multimedia/book2.jpeg" alt="Portada de La mente Old Money" />
             <div>
               <h3>La mente Old Money</h3>
               <p>Una arquitectura mental para pensar con legado.</p>
               <footer>
                 <span>$18.99</span>
-                <a class="buy-button" href="#"
+                <button class="buy-button" type="button" data-libro="old-money"
                   >Comprar <i class="fa-solid fa-cart-shopping"> </i>
-                </a>
+                </button>
               </footer>
             </div>
           </article>
           <article class="ebook-card">
             <img
               src="Recursos multimedia/book3.jpeg"
-              alt="Manual de nómada digital"
+              alt="Portada de Emprender"
             />
             <div>
               <h3>
@@ -130,16 +135,16 @@
               </p>
               <footer>
                 <span>$24.99</span>
-                <a class="buy-button" href="#"
+                <button class="buy-button" type="button" data-libro="emprender"
                   >Comprar <i class="fa-solid fa-cart-shopping"> </i>
-                </a>
+                </button>
               </footer>
             </div>
           </article>
           <article class="ebook-card">
             <img
               src="Recursos multimedia/book4.jpeg"
-              alt="Propuesta de servicios"
+              alt="Portada de Hablar como un CEO"
             />
             <div>
               <h3>
@@ -152,14 +157,14 @@
               </p>
               <footer>
                 <span>$12.99</span>
-                <a class="buy-button" href="#"
+                <button class="buy-button" type="button" data-libro="ceo"
                   >Comprar <i class="fa-solid fa-cart-shopping"> </i>
-                </a>
+                </button>
               </footer>
             </div>
           </article>
           <article class="ebook-card">
-            <img src="Recursos multimedia/book5.jpeg" alt="Hablar como líder" />
+            <img src="Recursos multimedia/book5.jpeg" alt="Portada de Storytelling para el éxito" />
             <div>
               <h3>
                 Storytelling para el éxito: Conecta, persuade y triunfa gracias
@@ -173,16 +178,16 @@
               </p>
               <footer>
                 <span>$18.99</span>
-                <a class="buy-button" href="#"
+                <button class="buy-button" type="button" data-libro="storytelling"
                   >Comprar <i class="fa-solid fa-cart-shopping"> </i>
-                </a>
+                </button>
               </footer>
             </div>
           </article>
           <article class="ebook-card">
             <img
               src="Recursos multimedia/book6.jpeg"
-              alt="Negociación consciente"
+              alt="Portada de Vender en tiempos difíciles"
             />
             <div>
               <h3>
@@ -195,13 +200,47 @@
               </p>
               <footer>
                 <span>$18.99</span>
-                <a class="buy-button" href="#"
+                <button class="buy-button" type="button" data-libro="vender"
                   >Comprar <i class="fa-solid fa-cart-shopping"> </i>
-                </a>
+                </button>
               </footer>
             </div>
           </article>
         </div>
+      </section>
+      <section id="carrito" aria-labelledby="titulo-carrito">
+        <h2 class="section-heading" id="titulo-carrito" tabindex="-1">Tu carrito</h2>
+        <p id="carrito-vacio">Tu carrito está vacío.</p>
+        <ul id="productos"></ul>
+        <template id="fila-libro">
+          <li>
+            <div><h3></h3><p></p></div>
+            <div class="acciones">
+              <button type="button" class="restar">−</button>
+              <span></span>
+              <button type="button" class="sumar">+</button>
+              <button type="button" class="eliminar">Eliminar</button>
+            </div>
+          </li>
+        </template>
+        <strong aria-live="polite">Total $<span id="total">0.00</span></strong>
+        <div class="acciones">
+          <button type="button" id="vaciar" disabled>Vaciar carrito</button>
+          <button type="button" id="finalizar" disabled>Finalizar compra simulada</button>
+          <a href="#coleccion">Volver al catálogo</a>
+        </div>
+        <p id="estado-compra" role="status"></p>
+        <p id="aviso-guardado" role="alert"></p>
+      </section>
+      <section aria-labelledby="titulo-lecturas">
+        <div class="catalogue-heading">
+          <h2 class="section-heading" id="titulo-lecturas">Lecturas <span>recomendadas</span></h2>
+          <p class="section-copy">Libros sobre gestión del tiempo. Datos y portadas de
+            <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer">Open Library</a>.
+          </p>
+        </div>
+        <p id="estado-lecturas" role="status">Cargando lecturas…</p>
+        <div class="blog-grid" id="lecturas"></div>
       </section>
     </main>
     <footer class="site-footer">
@@ -214,53 +253,46 @@
             crecimiento.
           </p>
           <div class="footer-social">
-            <a href="#" aria-label="Instagram">
-              <i class="fa-brands fa-instagram"> </i>
-            </a>
-            <a href="#" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"> </i>
-            </a>
+            <span role="img" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </span>
+            <span role="img" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </span>
             <a href="mailto:workando.ok@gmail.com" aria-label="Correo">
               <i class="fa-solid fa-envelope"> </i>
             </a>
-            <a href="#" aria-label="Correo">
-              <i class="fa-brands fa-spotify"></i>
-            </a>
+            <span role="img" aria-label="Spotify">
+              <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+            </span>
           </div>
         </section>
-        <nav>
-          <h3>Navegación</h3>
+        <nav aria-label="Navegación del pie">
+          <h2>Navegación</h2>
           <ul>
-            <li>
-              <a href="index.html">Inicio</a>
-            </li>
-            <li>
-              <a href="nosotros.html">Nosotros</a>
-            </li>
-            <li>
-              <a href="recursos.html">Recursos</a>
-            </li>
-            <li>
-              <a href="blogs.html">Blogs</a>
-            </li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="e-books.html">E-books</a></li>
           </ul>
         </nav>
-        <nav>
-          <h3>Herramientas</h3>
+        <nav aria-label="Herramientas">
+          <h2>Herramientas</h2>
           <ul>
-            <li><a href="#">Guías de productividad</a></li>
-            <li><a href="https://www.notion.com/es">Plantillas Notion</a></li>
+            <li><a href="recursos.html#descargas">Guías de productividad</a></li>
+            <li><a href="https://www.notion.com/es" target="_blank" rel="noopener noreferrer">Plantillas Notion</a></li>
             <li>
               <a
-                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/"
+                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/" target="_blank" rel="noopener noreferrer"
                 >Calculadora Freelance</a
               >
             </li>
-            <li><a href="https://discord.com/"> Comunidad Discord</a></li>
+            <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer"> Comunidad Discord</a></li>
           </ul>
         </nav>
         <section class="footer-newsletter" id="footer-newsletter">
-          <h3>Unite a la vibra</h3>
+          <h2>Unite a la vibra</h2>
           <p>Consejos únicos para tu trabajo y bienestar.</p>
           <form>
             <input
@@ -271,13 +303,13 @@
             />
             <button>Suscribirme</button>
           </form>
+          <p id="mensaje-newsletter" aria-live="polite"></p>
         </section>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Workando.</span>
         <div>
-          <a href="#">Términos</a>
-          <a href="#">Privacidad</a>
+          <span>Términos</span> <span>Privacidad</span>
         </div>
       </div>
     </footer>

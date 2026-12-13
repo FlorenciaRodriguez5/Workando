@@ -13,7 +13,10 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="Estilos/style.css" />
-    <title>Workando</title>
+    <title>Recursos para freelancers y trabajo remoto | Workando</title>
+    <meta name="description" content="Descubrí herramientas, guías y libros para organizar tu trabajo freelance, desarrollar tu carrera y cuidar tu bienestar." />
+    <link rel="icon" type="image/png" href="Recursos%20multimedia/Logo%201.png" />
+    <script src="JavaScript/main.js" defer></script>
   </head>
   <body class="home-page">
     <header class="site-header">
@@ -55,16 +58,15 @@
           <img
             class="hero-image"
             src="Recursos multimedia/img.jpeg"
-            alt="Persona trabajando"
+            alt="Sol sonriente con el mensaje «Keep going!»"
           />
         </div>
       </section>
       <section class="intro-section page-width">
         <h2 class="section-heading">¿Por qué <span>Workando?</span></h2>
         <p class="section-copy">
-          Todo lo necesario para florecer en tu carrera autónoma.Creamos puentes
-          de conocimiento entre tu vida laboral y tu paz mental. Todo lo
-          necesario para florecer en tu carrera autónoma.
+          Todo lo necesario para florecer en tu carrera autónoma. Creamos puentes
+          de conocimiento entre tu vida laboral y tu paz mental.
         </p>
         <div class="feature-grid">
           <article class="feature-card">
@@ -95,13 +97,12 @@
       </section>
       <section class="about-section alt">
         <div class="testimonial page-width">
-          <img src="Recursos multimedia/img1.jpeg" alt="Sofía Valenzuela" />
+          <img src="Recursos multimedia/img1.jpeg" alt="Ilustración con el mensaje «Have a good day»" />
           <div>
             <blockquote>
-              “"Gracias a los recursos de Workando, logré estructurar mi oferta
+              “Gracias a los recursos de Workando, logré estructurar mi oferta
               freelance y duplicar mis tarifas sin descuidar mis horas de surf y
-              naturaleza. ¡Una vibra totalmente transformadora!"Workando me
-              ayudó a trabajar con más libertad.”
+              naturaleza. ¡Una vibra totalmente transformadora!”
             </blockquote>
             <cite>Sofía Valenzuela · Diseñadora UX</cite>
           </div>
@@ -118,53 +119,46 @@
             crecimiento.
           </p>
           <div class="footer-social">
-            <a href="#" aria-label="Instagram">
-              <i class="fa-brands fa-instagram"> </i>
-            </a>
-            <a href="#" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"> </i>
-            </a>
+            <span role="img" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </span>
+            <span role="img" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </span>
             <a href="mailto:workando.ok@gmail.com" aria-label="Correo">
               <i class="fa-solid fa-envelope"> </i>
             </a>
-            <a href="#" aria-label="Spotify">
-              <i class="fa-brands fa-spotify"></i>
-            </a>
+            <span role="img" aria-label="Spotify">
+              <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+            </span>
           </div>
         </section>
-        <nav>
-          <h3>Navegación</h3>
+        <nav aria-label="Navegación del pie">
+          <h2>Navegación</h2>
           <ul>
-            <li>
-              <a href="index.html">Inicio</a>
-            </li>
-            <li>
-              <a href="nosotros.html">Nosotros</a>
-            </li>
-            <li>
-              <a href="recursos.html">Recursos</a>
-            </li>
-            <li>
-              <a href="e-books.html">E-books</a>
-            </li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="e-books.html">E-books</a></li>
           </ul>
         </nav>
-        <nav>
-          <h3>Herramientas</h3>
+        <nav aria-label="Herramientas">
+          <h2>Herramientas</h2>
           <ul>
-            <li><a href="#">Guías de productividad</a></li>
-            <li><a href="https://www.notion.com/es">Plantillas Notion</a></li>
+            <li><a href="recursos.html#descargas">Guías de productividad</a></li>
+            <li><a href="https://www.notion.com/es" target="_blank" rel="noopener noreferrer">Plantillas Notion</a></li>
             <li>
               <a
-                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/"
+                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/" target="_blank" rel="noopener noreferrer"
                 >Calculadora Freelance</a
               >
             </li>
-            <li><a href="https://discord.com/"> Comunidad Discord</a></li>
+            <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer"> Comunidad Discord</a></li>
           </ul>
         </nav>
         <section class="footer-newsletter" id="footer-newsletter">
-          <h3>Unite a la vibra</h3>
+          <h2>Unite a la vibra</h2>
           <p>Consejos para tu trabajo y bienestar.</p>
           <form>
             <input
@@ -173,11 +167,12 @@
               required
             /><button>Suscribirme</button>
           </form>
+          <p id="mensaje-newsletter" aria-live="polite"></p>
         </section>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Workando.</span>
-        <div><a href="#">Términos</a><a href="#">Privacidad</a></div>
+        <div><span>Términos</span> <span>Privacidad</span></div>
       </div>
     </footer>
   </body>

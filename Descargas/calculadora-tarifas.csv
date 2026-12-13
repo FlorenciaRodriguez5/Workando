@@ -1,0 +1,3 @@
+Tipo,Objetivo mensual,Gastos mensuales,Horas facturables por mes,Tarifa por hora
+Ejemplo,1200,300,75,=(B2+C2)/D2
+Plantilla - reemplazá los ceros y usá más de 0 horas,0,0,1,=(B3+C3)/D3

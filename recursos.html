@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Josefin+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Estilos/style.css" />
+    <title>Plantillas y recursos gratuitos para freelancers | Workando</title>
+    <meta name="description" content="Descargá una calculadora de tarifas, un modelo de contrato, un planificador semanal y otras herramientas para gestionar tus proyectos freelance." />
+    <link rel="icon" type="image/png" href="Recursos%20multimedia/Logo%201.png" />
+    <script src="JavaScript/main.js" defer></script>
+    <script src="JavaScript/recursos.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Menú principal">
+        <a class="logo" href="index.html"
+          ><img src="Recursos multimedia/Logo 1.png" alt="Workando"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a class="active" aria-current="page" href="recursos.html">Recursos</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="e-books.html">E-books</a></li>
+          <li>
+            <a class="newsletter-link" href="#footer-newsletter">Newsletter</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero page-width">
+        <p class="eyebrow">Recursos Workando</p>
+        <h1 class="section-heading">
+          Herramientas y <span>recursos</span> libres
+        </h1>
+        <p class="section-copy">
+          Plantillas y guías para simplificar tu vida como autónomo.
+        </p>
+        <div class="filters" role="group" aria-label="Filtrar recursos por categoría">
+          <button type="button" class="active" data-categoria="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-categoria="plantillas" aria-pressed="false">Plantillas</button>
+          <button type="button" data-categoria="productividad" aria-pressed="false">Productividad</button>
+          <button type="button" data-categoria="finanzas" aria-pressed="false">Finanzas</button>
+          <button type="button" data-categoria="rutina" aria-pressed="false">Rutina</button>
+        </div>
+      </section>
+      <!-- Grilla reutilizable de herramientas. -->
+      <section id="descargas" class="resource-grid page-width">
+        <article class="resource-card" data-categoria="finanzas">
+          <i class="fa-solid fa-calculator"></i
+          ><span class="tag">Finanzas</span>
+          <h2>Calculadora de tarifas</h2>
+          <p>Definí cuánto cobrar por hora.</p>
+          <a class="resource-download" href="Descargas/calculadora-tarifas.csv" download>Descargar gratis (CSV)</a>
+        </article>
+        <article class="resource-card" data-categoria="plantillas">
+          <i class="fa-solid fa-table-columns"></i
+          ><span class="tag">Plantillas</span>
+          <h2>Dashboard Notion</h2>
+          <p>Organizá tus proyectos.</p>
+          <a class="resource-download" href="Descargas/dashboard-notion.csv" download>Descargar gratis (CSV)</a>
+        </article>
+        <article class="resource-card" data-categoria="productividad">
+          <i class="fa-solid fa-briefcase"></i
+          ><span class="tag">Productividad</span>
+          <h2>Manual de negociación</h2>
+          <p>Atraé mejores proyectos.</p>
+          <a class="resource-download" href="Descargas/manual-negociacion.txt" download>Descargar gratis (TXT)</a>
+        </article>
+        <article class="resource-card" data-categoria="rutina">
+          <i class="fa-solid fa-clock"></i><span class="tag">Rutina</span>
+          <h2>Planner slow</h2>
+          <p>Equilibrá trabajo y pausas.</p>
+          <a class="resource-download" href="Descargas/planner-slow.csv" download>Descargar gratis (CSV)</a>
+        </article>
+        <article class="resource-card" data-categoria="finanzas">
+          <i class="fa-solid fa-shield"></i><span class="tag">Finanzas</span>
+          <h2>Contrato freelance</h2>
+          <p>Protegé tu trabajo creativo.</p>
+          <a class="resource-download" href="Descargas/contrato-freelance.txt" download>Descargar gratis (TXT)</a>
+        </article>
+        <article class="resource-card" data-categoria="plantillas">
+          <i class="fa-solid fa-palette"></i><span class="tag">Plantillas</span>
+          <h2>Kit de marca personal</h2>
+          <p>Construí tu narrativa.</p>
+          <a class="resource-download" href="Descargas/kit-marca-personal.txt" download>Descargar gratis (TXT)</a>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <section class="footer-info">
+          <img src="Recursos multimedia/Banner.png" alt="Workando" />
+          <p>
+            El espacio donde el trabajo remoto, la creatividad libre y el
+            profesionalismo consciente florecen juntos bajo el sol del
+            crecimiento.
+          </p>
+          <div class="footer-social">
+            <span role="img" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </span>
+            <span role="img" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </span>
+            <a href="mailto:workando.ok@gmail.com" aria-label="Correo">
+              <i class="fa-solid fa-envelope"> </i>
+            </a>
+            <span role="img" aria-label="Spotify">
+              <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+            </span>
+          </div>
+        </section>
+
+        <nav aria-label="Navegación del pie">
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="e-books.html">E-books</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Herramientas">
+          <h2>Herramientas</h2>
+          <ul>
+            <li><a href="recursos.html#descargas">Guías de productividad</a></li>
+            <li><a href="https://www.notion.com/es" target="_blank" rel="noopener noreferrer">Plantillas Notion</a></li>
+            <li>
+              <a
+                href="https://www.payoneer.com/es/resources/tools/freelance-hourly-rate-calculator/" target="_blank" rel="noopener noreferrer"
+                >Calculadora Freelance</a
+              >
+            </li>
+            <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer"> Comunidad Discord</a></li>
+          </ul>
+        </nav>
+        <section class="footer-newsletter" id="footer-newsletter">
+          <h2>Unite a la vibra</h2>
+          <p>Consejos para tu trabajo y bienestar.</p>
+          <form>
+            <input
+              type="email" aria-label="Correo electrónico"
+              placeholder="persona@correo.com"
+              required
+            /><button>Suscribirme</button>
+          </form>
+          <p id="mensaje-newsletter" aria-live="polite"></p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Workando.</span>
+        <div><span>Términos</span> <span>Privacidad</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
