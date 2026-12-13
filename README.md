@@ -21,16 +21,6 @@ Es el proyecto final del curso de Front-End JavaScript de Talento Tech.
 - Fetch, promesas y `async/await` para consultar Open Library.
 - Google Fonts y Font Awesome para las tipografías y los íconos.
 
-## Cómo ejecutar el proyecto localmente
-
-1. Descargá el proyecto y abrí la carpeta que contiene `index.html`.
-2. Iniciá un servidor local desde esa carpeta. Si tenés Python 3, podés usar este comando en la terminal.
-
-   ```bash
-   python -m http.server 8000 --bind 127.0.0.1
-   ```
-
-3. Abrí [Workando](http://127.0.0.1:8000/) en el navegador.
 
 ## Aclaraciones
 
